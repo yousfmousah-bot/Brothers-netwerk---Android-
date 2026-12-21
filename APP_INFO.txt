@@ -1,0 +1,4 @@
+Brothers Network Android wrapper
+Website: https://brothers-network.vercel.app/
+Application ID: com.htmlapp.brothersnetwerk.r9sm
+Version: 1.0.1 (4)
